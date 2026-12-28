@@ -1,5 +1,9 @@
 ## CHANGELOG
 
+### v0.1.3 (2026-12-28)
+
+* Maintenance - Upgrade dependencies
+
 ### v0.1.2 (2022-07-21)
 
 * Support windows paths for command scanning
