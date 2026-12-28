@@ -24,4 +24,4 @@ include = [
 ]
 
 [dev-dependencies]
-doc-comment = "^0.3"
+doc-comment = "^0.3.4"
