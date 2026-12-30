@@ -1,8 +1,6 @@
 # cliparser
 
-[![crates.io](https://img.shields.io/crates/v/cliparser.svg)](https://crates.io/crates/cliparser) [![CI](https://github.com/sagiegurari/cliparser/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/sagiegurari/cliparser/actions/workflows/ci.yml) [![codecov](https://codecov.io/gh/sagiegurari/cliparser/branch/master/graph/badge.svg)](https://codecov.io/gh/sagiegurari/cliparser)<br>
-[![license](https://img.shields.io/crates/l/cliparser.svg)](https://github.com/sagiegurari/cliparser/blob/master/LICENSE) [![Documentation](https://docs.rs/cliparser/badge.svg)](https://docs.rs/cliparser) [![downloads](https://img.shields.io/crates/d/cliparser.svg)](https://crates.io/crates/cliparser)<br>
-[![Built with cargo-make](https://sagiegurari.github.io/cargo-make/assets/badges/cargo-make.svg)](https://sagiegurari.github.io/cargo-make)
+[![crates.io](https://img.shields.io/crates/v/cliparser.svg)](https://crates.io/crates/cliparser) [![CI](https://github.com/sagiegurari/cliparser/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/sagiegurari/cliparser/actions/workflows/ci.yml) [![codecov](https://codecov.io/gh/sagiegurari/cliparser/branch/master/graph/badge.svg)](https://codecov.io/gh/sagiegurari/cliparser) [![license](https://img.shields.io/crates/l/cliparser.svg)](https://github.com/sagiegurari/cliparser/blob/master/LICENSE) [![Documentation](https://docs.rs/cliparser/badge.svg)](https://docs.rs/cliparser) [![downloads](https://img.shields.io/crates/d/cliparser.svg)](https://crates.io/crates/cliparser) [![Built with cargo-make](https://sagiegurari.github.io/cargo-make/assets/badges/cargo-make.svg)](https://sagiegurari.github.io/cargo-make)
 
 > Simple command line parser.
 
